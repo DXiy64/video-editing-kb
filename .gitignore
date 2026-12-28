@@ -1,9 +1,12 @@
-# Obsidian personal workspace state (keep shared vault settings)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+# Obsidian personal workspace & volatile UI state (keep shared vault settings)
+.obsidian/workspace*.json
 .obsidian/plugins/
 .obsidian/community-plugins.json
 .obsidian/cache
+.obsidian/graph.json
+
+# Offline HTML mirrors (excluded from repo & AI scan to avoid duplicate noise)
+99-附件与离线版/*.html
 
 # OS junk
 .DS_Store
