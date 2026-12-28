@@ -1,0 +1,11 @@
+# Obsidian personal workspace state (keep shared vault settings)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/community-plugins.json
+.obsidian/cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

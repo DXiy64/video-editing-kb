@@ -1,0 +1,2303 @@
+{
+    "name":  "个人视频剪辑总知识库",
+    "generated_at":  "2026-12-28 14:27:45",
+    "total_ae_cases":  111,
+    "total_images":  782,
+    "pipelines":  [
+                      {
+                          "id":  "01-纯AE原生",
+                          "label":  "01 · 纯 AE 原生（零插件 / Deep Glow 可选）",
+                          "count":  17
+                      },
+                      {
+                          "id":  "02-Element3D与混合",
+                          "label":  "02 · Element 3D 与 3D 混合管线",
+                          "count":  41
+                      },
+                      {
+                          "id":  "03-Trapcode粒子与3D",
+                          "label":  "03 · Trapcode 粒子与 3D 系列",
+                          "count":  26
+                      },
+                      {
+                          "id":  "04-Stardust节点粒子",
+                          "label":  "04 · Superluminal Stardust 节点粒子",
+                          "count":  8
+                      },
+                      {
+                          "id":  "05-物理流体与专精扩展",
+                          "label":  "05 · 物理、流体与专精插件/扩展",
+                          "count":  19
+                      }
+                  ],
+    "cases":  [
+                  {
+                      "Num":  1,
+                      "Title":  "AE 玻璃破碎 · 裂缝光效（双 E3D 层 Matte Shadow 抠缝法）",
+                      "FileNameNoExt":  "AE-玻璃破碎 · 裂缝光效",
+                      "Slug":  "ae-glass-crack-glow",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-glass-crack-glow/AE-玻璃破碎 · 裂缝光效.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Shine",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Element 3D · Deep Glow · Trapcode Shine",
+                      "Category":  "第三方插件",
+                      "Summary":  "玻璃破碎与裂缝紫粉自发光、放射光芒",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1yk4y1U7no/",
+                      "BvId":  "BV1yk4y1U7no",
+                      "Duration":  "05:03",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  2,
+                      "Title":  "AE 动漫火焰制作（纯程序化赛璐璐风格）",
+                      "FileNameNoExt":  "AE-动漫火焰制作",
+                      "Slug":  "ae-anime-fire",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-anime-fire/AE-动漫火焰制作.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "核心原生 · 核心纯原生 · Deep Glow (可选)",
+                      "Category":  "核心原生",
+                      "Summary":  "纯程序化赛璐璐动漫发光火焰（含双层原生 Glow 替代）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1b2K5e8EFm/",
+                      "BvId":  "BV1b2K5e8EFm",
+                      "Duration":  "06:39",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  3,
+                      "Title":  "AE 漫剪 PV 科技感腐蚀消散转场",
+                      "FileNameNoExt":  "AE-漫剪 PV 科技感腐蚀消散转场",
+                      "Slug":  "ae-pv-tech-transition",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-pv-tech-transition/AE-漫剪 PV 科技感腐蚀消散转场.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Trapcode Form",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Trapcode Form · Particular · Deep Glow",
+                      "Category":  "第三方插件",
+                      "Summary":  "漫剪 PV 像素腐蚀消散转场（含全量参数表）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1LhN7e5E4z/",
+                      "BvId":  "BV1LhN7e5E4z",
+                      "Duration":  "19:38",
+                      "ImagesCount":  10,
+                      "HasParamSheet":  true
+                  },
+                  {
+                      "Num":  4,
+                      "Title":  "AE 文字牵线（木偶吊线）制作指南",
+                      "FileNameNoExt":  "AE-文字牵线（木偶吊线）制作指南",
+                      "Slug":  "ae-text-string-connect",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-text-string-connect/AE-文字牵线（木偶吊线）制作指南.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Plexus"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Rowbyte Plexus 3.x",
+                      "Category":  "第三方插件",
+                      "Summary":  "木偶吊线 / 文字 3D 牵线联动（附原生 createPath 替代）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1oMZSBVEKE/",
+                      "BvId":  "BV1oMZSBVEKE",
+                      "Duration":  "03:39",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  5,
+                      "Title":  "AE 时间静止/定格残影拖尾（Element 3D + Trapcode Particular）",
+                      "FileNameNoExt":  "AE-时间静止 定格残影拖尾",
+                      "Slug":  "ae-time-freeze-trail",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-time-freeze-trail/AE-时间静止 定格残影拖尾.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Trapcode Particular · Element 3D (可选)",
+                      "Category":  "第三方插件",
+                      "Summary":  "《明日方舟》PV 风时间静止/定格残影拖尾",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1sijczvEKC/",
+                      "BvId":  "BV1sijczvEKC",
+                      "Duration":  "04:45",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  6,
+                      "Title":  "AE 制作概念线条运动（Element 3D 极细圆环 + 动画引擎插值法）",
+                      "FileNameNoExt":  "AE-制作概念线条运动",
+                      "Slug":  "ae-concept-line-motion",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-concept-line-motion/AE-制作概念线条运动.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Element 3D (2.2.3)",
+                      "Category":  "第三方插件",
+                      "Summary":  "抽象概念 3D 线条流体雕塑（零外部素材）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1auyPzZEQJ/",
+                      "BvId":  "BV1auyPzZEQJ",
+                      "Duration":  "03:22",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  7,
+                      "Title":  "AE 制作 MC 风格像素文字汇聚（Trapcode Form）",
+                      "FileNameNoExt":  "AE-制作 MC 风格像素文字汇聚",
+                      "Slug":  "ae-mc-text-converge",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-mc-text-converge/AE-制作 MC 风格像素文字汇聚.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "第三方插件 · Trapcode Form · Deep Glow 2 (可选原生 Glow)",
+                      "Category":  "第三方插件",
+                      "Summary":  "Minecraft 风格像素方块文字斜向羽化汇聚",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1BhCxzFEPz/",
+                      "BvId":  "BV1BhCxzFEPz",
+                      "Duration":  "04:18",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  8,
+                      "Title":  "AE 导入 3D 模型动画完全指南（FBX 烘焙 + 动画选项手动载入）",
+                      "FileNameNoExt":  "AE-导入 3D 模型动画完全指南",
+                      "Slug":  "ae-2027-import-model-anim",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-2027-import-model-anim/AE-导入 3D 模型动画完全指南.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生（需外部 FBX）",
+                      "Category":  "纯原生 / 3D管线",
+                      "Summary":  "FBX 烘焙动画导入 AE 2027 高级 3D 与动画选项载入",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1nKsE6EEzr/",
+                      "BvId":  "BV1nKsE6EEzr",
+                      "Duration":  "03:56",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  9,
+                      "Title":  "AE 卡通渐进式多条转场 / Cartoon Multi-Bar Wipe Transition",
+                      "FileNameNoExt":  "AE-卡通渐进式多条转场 Cartoon Multi-Bar Wipe Tra",
+                      "Slug":  "ae-cartoon-transition",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-cartoon-transition/AE-卡通渐进式多条转场 Cartoon Multi-Bar Wipe Tra.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (Card Wipe)",
+                      "Category":  "纯原生 / 转场",
+                      "Summary":  "渐进式多条卡通转场（径向渐变驱动 Card Wipe）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "03:58",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  10,
+                      "Title":  "AE 玻璃切片效果（长虹玻璃折射 + 动态错位抖动墙）",
+                      "FileNameNoExt":  "AE-玻璃切片效果",
+                      "Slug":  "ae-glass-slice-effect",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-glass-slice-effect/AE-玻璃切片效果.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (CC Blobbylize)",
+                      "Category":  "纯原生 / 材质",
+                      "Summary":  "长虹玻璃切片折射与动态错位抖动墙",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV17pUaztEQY/",
+                      "BvId":  "BV17pUaztEQY",
+                      "Duration":  "03:21",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  11,
+                      "Title":  "AE 原生黑白闪冲击帧与横向拉丝笔触（ae-bw-impact-flash）",
+                      "FileNameNoExt":  "AE-原生黑白闪冲击帧与横向拉丝笔触",
+                      "Slug":  "ae-bw-impact-flash",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-bw-impact-flash/AE-原生黑白闪冲击帧与横向拉丝笔触.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (CC Threshold)",
+                      "Category":  "纯原生 / 风格化",
+                      "Summary":  "黑白闪冲击帧与横向拉丝笔触",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "04:15",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  12,
+                      "Title":  "AE 制作卡通卡片人物白边抽帧背板（`ae-cartoon-card-character`）",
+                      "FileNameNoExt":  "AE-制作卡通卡片人物白边抽帧背板",
+                      "Slug":  "ae-cartoon-card-character",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-cartoon-card-character/AE-制作卡通卡片人物白边抽帧背板.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (Simple Choker)",
+                      "Category":  "纯原生 / 风格化",
+                      "Summary":  "卡通立绘白边抽帧跳动背板（`time` 表达式）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "02:45",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  13,
+                      "Title":  "AE 3D 文字拖尾（纯原生零插件） / 3D Perspective Text Trail",
+                      "FileNameNoExt":  "AE-3D 文字拖尾（纯原生零插件） 3D Perspective Text",
+                      "Slug":  "ae-text-trail",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-text-trail/AE-3D 文字拖尾（纯原生零插件） 3D Perspective Text.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (Echo)",
+                      "Category":  "纯原生 / 文字",
+                      "Summary":  "3D 描边文字透视推进与 Echo 残影拖尾",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "02:20",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  14,
+                      "Title":  "AE 螺旋胶卷破碎制作（纯原生方案）",
+                      "FileNameNoExt":  "AE-螺旋胶卷破碎制作",
+                      "Slug":  "ae-spiral-film-shatter",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-spiral-film-shatter/AE-螺旋胶卷破碎制作.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (CC Cylinder/Shatter)",
+                      "Category":  "纯原生 / 破碎",
+                      "Summary":  "螺旋胶卷圆柱盘旋与局部玻璃碎裂（Shatter 粘性）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:08",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  15,
+                      "Title":  "AE 风格化环形音频频谱（Stylized Radial Audio Spectrum）",
+                      "FileNameNoExt":  "AE-风格化环形音频频谱",
+                      "Slug":  "ae-stylized-audio-spectrum",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-stylized-audio-spectrum/AE-风格化环形音频频谱.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生",
+                                      "Trapcode 3D Stroke"
+                                  ],
+                      "PluginBadge":  "核心原生 · 核心原生 · 3D Stroke (可选)",
+                      "Category":  "纯原生 / 音频",
+                      "Summary":  "风格化环形透视音频频谱（3D Stroke 可选描边）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "04:10",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  16,
+                      "Title":  "AE 礼盒折叠转真实 3D 礼盒动画（Gift Box Fold → Real 3D Reveal）",
+                      "FileNameNoExt":  "AE-礼盒折叠转真实 3D 礼盒动画",
+                      "Slug":  "ae-gift-box-fold",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-gift-box-fold/AE-礼盒折叠转真实 3D 礼盒动画.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "原生+插件 · 原生折叠 + E3D (可选)",
+                      "Category":  "纯原生 / 3D合成",
+                      "Summary":  "6 面 3D 礼盒铰链折叠疾转切换真实礼盒",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "07:52",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  17,
+                      "Title":  "AE 单实例 4 系统无限烟花（Trapcode Particular V2027）",
+                      "FileNameNoExt":  "AE-单实例 4 系统无限烟花",
+                      "Slug":  "ae-infinite-fireworks",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-infinite-fireworks/AE-单实例 4 系统无限烟花.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular V2027+",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "单实例 4 系统无限烟花级联爆开与拖尾",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1cgnz6aEAo/",
+                      "BvId":  "BV1cgnz6aEAo",
+                      "Duration":  "05:55",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  18,
+                      "Title":  "AE 动漫彩条运动与立体扭转飘带（Anime Color Ribbons）",
+                      "FileNameNoExt":  "AE-动漫彩条运动与立体扭转飘带",
+                      "Slug":  "ae-anime-color-ribbons",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-anime-color-ribbons/AE-动漫彩条运动与立体扭转飘带.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "立体五色动漫彩带扭转飘带",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1X2yozVEnQ/",
+                      "BvId":  "BV1X2yozVEnQ",
+                      "Duration":  "04:27",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  19,
+                      "Title":  "AE 制作卡通 Q 弹网格背景（`ae-cartoon-bouncy-bg`）",
+                      "FileNameNoExt":  "AE-制作卡通 Q 弹网格背景",
+                      "Slug":  "ae-cartoon-bouncy-bg",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-cartoon-bouncy-bg/AE-制作卡通 Q 弹网格背景.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular (附原生替代)",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "卡通 Q 弹网格背景（含弹性表达式 \u0026 Start at Birth 避坑）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1pvy6z2Epv/",
+                      "BvId":  "BV1pvy6z2Epv",
+                      "Duration":  "04:16",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  20,
+                      "Title":  "AE 制作字符空间（多字体 3D 垂直字流）",
+                      "FileNameNoExt":  "AE-制作字符空间",
+                      "Slug":  "ae-character-space",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-character-space/AE-制作字符空间.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "多字体 3D 字符上升空间（26 帧裁剪避坑）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "05:14",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  21,
+                      "Title":  "AE 爱心粒子爆炸（圆盘爆开 → 先快后慢 → 延迟湍流飘散）",
+                      "FileNameNoExt":  "AE-爱心粒子爆炸",
+                      "Slug":  "ae-heart-particle-burst",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-heart-particle-burst/AE-爱心粒子爆炸.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular · Deep Glow",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "爱心粒子圆盘爆开先快后慢与延迟湍流飘散",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:03",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  22,
+                      "Title":  "AE 粒子意境瀑布（双组 Trapcode Particular 蒙太奇拆分）",
+                      "FileNameNoExt":  "AE-粒子意境瀑布",
+                      "Slug":  "ae-particle-waterfall",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-particle-waterfall/AE-粒子意境瀑布.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "双组粒子蒙太奇拆分意境瀑布（圆环图层发射）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "08:23",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  23,
+                      "Title":  "绚丽丝光穿梭背景（AE Silky Light Ribbon）",
+                      "FileNameNoExt":  "AE-绚丽丝光穿梭背景",
+                      "Slug":  "ae-silky-light-ribbon",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-silky-light-ribbon/AE-绚丽丝光穿梭背景.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Trapcode 3D Stroke",
+                                      "Trapcode Starglow",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · 3D Stroke · Particular · Starglow · Deep Glow",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "绚丽丝光上下穿梭背景（1:10 细条精灵）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "05:01",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  24,
+                      "Title":  "AE 流光速度线与冲击波隧道制作",
+                      "FileNameNoExt":  "AE-流光速度线与冲击波隧道制作",
+                      "Slug":  "ae-glowing-speed-lines",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-glowing-speed-lines/AE-流光速度线与冲击波隧道制作.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular · Deep Glow (可选)",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "圆环发射锥形流光速度线与等距冲击波隧道",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:19",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  25,
+                      "Title":  "AE 黑球效果（星盘黑洞 / 红白条纹吸积环）",
+                      "FileNameNoExt":  "AE-黑球效果",
+                      "Slug":  "ae-black-sphere-effect",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-black-sphere-effect/AE-黑球效果.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular + AE 原生",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "黑球星盘黑洞与红白条纹吸积环（CC Flo Motion）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "09:00",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  26,
+                      "Title":  "AE 动漫 OP 光线三镜头（《刀剑神域 Alicization》风）",
+                      "FileNameNoExt":  "AE-动漫 OP 光线三镜头",
+                      "Slug":  "ae-anime-op-light-rays",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-anime-op-light-rays/AE-动漫 OP 光线三镜头.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Trapcode Form",
+                                      "Trapcode Starglow"
+                                  ],
+                      "PluginBadge":  "插件 · Particular · Form · Starglow (可选)",
+                      "Category":  "粒子 / OP光线",
+                      "Summary":  "动漫 OP 光线三镜头（光流线 / Form 星云球 / 方形光柱）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "19:21",
+                      "ImagesCount":  10,
+                      "HasParamSheet":  true
+                  },
+                  {
+                      "Num":  27,
+                      "Title":  "动漫文字阵列水波扩散动效 | Anime Grid Text Motion",
+                      "FileNameNoExt":  "AE-动漫文字阵列水波扩散动效 Anime Grid Text Motion",
+                      "Slug":  "ae-anime-text-motion",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-anime-text-motion/AE-动漫文字阵列水波扩散动效 Anime Grid Text Motion.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Form + AE 原生",
+                      "Category":  "粒子 / Form",
+                      "Summary":  "动漫文字阵列 7×6 水波扩散与双蒙版晕染",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "10:11",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  28,
+                      "Title":  "AE 花海动画（Trapcode Form · 逐帧像素核验版）",
+                      "FileNameNoExt":  "AE-花海动画",
+                      "Slug":  "ae-flower-sea-anim",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-flower-sea-anim/AE-花海动画.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Form + AE 原生",
+                      "Category":  "粒子 / Form",
+                      "Summary":  "摇曳花海 3D 阵列（循环闭环 + Shading 受光）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:33",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  29,
+                      "Title":  "AE 制作卡通像素眼泪效果 `[需插件: Trapcode Form]`",
+                      "FileNameNoExt":  "AE-制作卡通像素眼泪效果 `[需插件 Trapcode Form]`",
+                      "Slug":  "ae-cartoon-tears",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-cartoon-tears/AE-制作卡通像素眼泪效果 `[需插件 Trapcode Form]`.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Form (附原生替代)",
+                      "Category":  "粒子 / Form",
+                      "Summary":  "卡通方块像素眼泪贴图驱动（附原生像素化替代）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "03:05",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  30,
+                      "Title":  "AE 制作 MC 方块风卡通立体地图（Trapcode Mir 3）",
+                      "FileNameNoExt":  "AE-制作 MC 方块风卡通立体地图",
+                      "Slug":  "ae-mc-cartoon-map",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-mc-cartoon-map/AE-制作 MC 方块风卡通立体地图.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Mir"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Mir 3 + AE 原生",
+                      "Category":  "3D地形 / Mir",
+                      "Summary":  "MC 方块风非洲卡通立体地图（高度图置换）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV16sxx6GEBU/",
+                      "BvId":  "BV16sxx6GEBU",
+                      "Duration":  "04:21",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  31,
+                      "Title":  "AE 抽象生长转场（Trapcode Mir 3 + 马赛克叠化贴图）",
+                      "FileNameNoExt":  "AE-抽象生长转场",
+                      "Slug":  "ae-abstract-growth-transition",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-abstract-growth-transition/AE-抽象生长转场.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Mir"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Mir 3 + AE 原生",
+                      "Category":  "3D地形 / Mir",
+                      "Summary":  "马赛克叠化驱动 Mir 抽象立体像素生长转场",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:41",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  32,
+                      "Title":  "AE 卡通线条（强透视双眼圆环隧道） / Cartoon Perspective Tunnel Lines",
+                      "FileNameNoExt":  "AE-卡通线条（强透视双眼圆环隧道） Cartoon Perspective",
+                      "Slug":  "ae-cartoon-lines",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-cartoon-lines/AE-卡通线条（强透视双眼圆环隧道） Cartoon Perspective.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode EchoSpace"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode EchoSpace (附原生替代)",
+                      "Category":  "3D空间 / EchoSpace",
+                      "Summary":  "强透视双眼圆环隧道（含纯原生 3D index 替代）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "02:47",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  33,
+                      "Title":  "AE 3D 逐张发牌动画（Element 3D Animation Engine）",
+                      "FileNameNoExt":  "AE-3D 逐张发牌动画",
+                      "Slug":  "ae-card-dealing-anim",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-card-dealing-anim/AE-3D 逐张发牌动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "3D 逐张发牌散牌动画（Animation Engine 形状顺序）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "04:15",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  34,
+                      "Title":  "AE 视觉错觉文字/图片空间投射（Anamorphic Projection · E3D）",
+                      "FileNameNoExt":  "AE-视觉错觉文字 图片空间投射",
+                      "Slug":  "ae-text-space",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-text-space/AE-视觉错觉文字 图片空间投射.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "视觉错觉空间投射文字/图片（Anamorphic 阶梯 OBJ）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "05:18",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  35,
+                      "Title":  "风格化黑白 3D 书本按人物轮廓炸开（Stylized Black \u0026 White 3D Book Scatter）",
+                      "FileNameNoExt":  "AE-风格化黑白 3D 书本按人物轮廓炸开",
+                      "Slug":  "ae-stylized-scene-v1",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-stylized-scene-v1/AE-风格化黑白 3D 书本按人物轮廓炸开.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode 3D Stroke"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · 3D Stroke",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "风格化黑白 3D 书本按人物轮廓炸开（Layer 发射）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "06:06",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  36,
+                      "Title":  "AE 风格化场景制作（黑白高光 + 白描边 3D 心形阵列）",
+                      "FileNameNoExt":  "AE-风格化场景制作",
+                      "Slug":  "ae-stylized-scene-v2",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-stylized-scene-v2/AE-风格化场景制作.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D + AE 原生",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "黑白高光阈值 + 白描边 3D 心形升空阵列",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "03:17",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  37,
+                      "Title":  "动漫镜中人物制作（E3D 雕花圆镜 + 玻璃反光 + 多图阵列）",
+                      "FileNameNoExt":  "AE-动漫镜中人物制作",
+                      "Slug":  "ae-anime-mirror-character",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-anime-mirror-character/AE-动漫镜中人物制作.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D + AE 原生",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "E3D 雕花圆镜多图阵列与玻璃反光叠加",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "12:00",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  38,
+                      "Title":  "AE 意境雨伞翻书（Element 3D + Particular）",
+                      "FileNameNoExt":  "AE-意境雨伞翻书",
+                      "Slug":  "ae-umbrella-page-flip",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-umbrella-page-flip/AE-意境雨伞翻书.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Trapcode Particular",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "意境雨伞翻书（Force Opacity 99 + 弯曲 + 掉落星星）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "15:08",
+                      "ImagesCount":  9,
+                      "HasParamSheet":  true
+                  },
+                  {
+                      "Num":  39,
+                      "Title":  "金色流光线条与翻飞书页（AE Glowing Light Lines）",
+                      "FileNameNoExt":  "AE-金色流光线条与翻飞书页",
+                      "Slug":  "ae-glowing-light-lines",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-glowing-light-lines/AE-金色流光线条与翻飞书页.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Particular · Element 3D · Deep Glow(可选)",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "金色流光线条、星点与 E3D 预渲染翻飞书页",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1NSytzUEuA/",
+                      "BvId":  "BV1NSytzUEuA",
+                      "Duration":  "15:24",
+                      "ImagesCount":  10,
+                      "HasParamSheet":  true
+                  },
+                  {
+                      "Num":  40,
+                      "Title":  "动漫花瓣雨（E3D 单瓣预渲染 + Particular 流体 + Deep Glow 2 色差）",
+                      "FileNameNoExt":  "AE-动漫花瓣雨",
+                      "Slug":  "ae-anime-petal-rain",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-anime-petal-rain/AE-动漫花瓣雨.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Particular · Deep Glow 2",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "动漫花瓣雨（E3D 预渲染 + 流体 + Deep Glow 2 色差）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "04:43",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  41,
+                      "Title":  "AE E3D × Particular 真实前后穿插（Z-Buffer 交互）",
+                      "FileNameNoExt":  "AE-E3D × Particular 真实前后穿插",
+                      "Slug":  "ae-e3d-particle-interaction",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-e3d-particle-interaction/AE-E3D × Particular 真实前后穿插.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Trapcode Particular",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "E3D × Particular 真实前后穿插（Z-Buffer 深度交互）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "09:39",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  42,
+                      "Title":  "AE 分裂动画（Stardust 节点粒子）",
+                      "FileNameNoExt":  "AE-分裂动画",
+                      "Slug":  "ae-split-animation",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-split-animation/AE-分裂动画.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Superluminal Stardust",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "翅膀分裂拖尾动画（13 节点拓扑 + 窗口产卵）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "09:16",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  43,
+                      "Title":  "AE 能量流动特效（Stardust 路径变形 + 烟雾升腾长条贴图）",
+                      "FileNameNoExt":  "AE-能量流动特效",
+                      "Slug":  "ae-energy-flow",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-energy-flow/AE-能量流动特效.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Stardust · Deep Glow",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "路径变形能量流带（500×3000 烟雾贴图 + Deep Glow）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "07:33",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  44,
+                      "Title":  "AE 3D 空间胶卷飞舞（Stardust 路径变形与 Replica 阵列）",
+                      "FileNameNoExt":  "AE-3D 空间胶卷飞舞",
+                      "Slug":  "ae-flying-film-strip",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-flying-film-strip/AE-3D 空间胶卷飞舞.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Superluminal Stardust",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "3D 空间胶卷飞舞与 Replica 阵列（景深虚化）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "11:28",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  45,
+                      "Title":  "AE 剑流汇聚制作（Stardust 3D 飞剑阵列）",
+                      "FileNameNoExt":  "AE-剑流汇聚制作",
+                      "Slug":  "ae-sword-stream-converge",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-sword-stream-converge/AE-剑流汇聚制作.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Superluminal Stardust",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "多重青铜剑流螺旋汇聚（路径灯序与双开定向纠偏）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "10:31",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  46,
+                      "Title":  "AE 卡通眼泪汪汪效果（Stardust 3D Volume 液态水柱 + AE 原生焦散）",
+                      "FileNameNoExt":  "AE-卡通眼泪汪汪效果",
+                      "Slug":  "ae-watery-anime-eyes",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-watery-anime-eyes/AE-卡通眼泪汪汪效果.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Stardust + AE 原生焦散",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "3D Volume 液态泪柱（IOR 1.333）+ 原生焦散合成",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "07:47",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  47,
+                      "Title":  "AE 指纹转场 → 3D 档案箱群与浮现红指纹地面",
+                      "FileNameNoExt":  "AE-指纹转场 → 3D 档案箱群与浮现红指纹地面",
+                      "Slug":  "ae-fingerprint-transition",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-fingerprint-transition/AE-指纹转场 → 3D 档案箱群与浮现红指纹地面.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Stardust + AE 原生",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "指纹转场 → 3D 档案箱群与浮现红指纹地面（12 节点）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1VP3x6dEqL/",
+                      "BvId":  "BV1VP3x6dEqL",
+                      "Duration":  "22:15",
+                      "ImagesCount":  10,
+                      "HasParamSheet":  true
+                  },
+                  {
+                      "Num":  48,
+                      "Title":  "AE 遮罩驱动粒子流动（Fluxion 矢量场工作流）",
+                      "FileNameNoExt":  "AE-遮罩驱动粒子流动",
+                      "Slug":  "ae-particle-flow",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-particle-flow/AE-遮罩驱动粒子流动.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Fluxion"
+                                  ],
+                      "PluginBadge":  "插件 · Fluxion v1.1+ (GPU)",
+                      "Category":  "专精插件 / 流场",
+                      "Summary":  "Fluxion v1.1 遮罩矢量场曲线粒子流动（防崩实核）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "05:02",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  49,
+                      "Title":  "等距箭头线条迷宫（AE Line Maze / Orthogonal Arrow Puzzle）",
+                      "FileNameNoExt":  "AE-等距箭头线条迷宫",
+                      "Slug":  "ae-line-maze",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-line-maze/AE-等距箭头线条迷宫.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "BAO Boa"
+                                  ],
+                      "PluginBadge":  "插件 · BAO Boa (附原生替代)",
+                      "Category":  "专精插件 / 路径",
+                      "Summary":  "等距箭头线条迷宫解谜动画（BAO Boa / Trim Paths 替代）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "05:30",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  50,
+                      "Title":  "AE 迷宫生长动画（双层水波电路质感）",
+                      "FileNameNoExt":  "AE-迷宫生长动画",
+                      "Slug":  "ae-maze-growth-anim",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-maze-growth-anim/AE-迷宫生长动画.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "MazeFX",
+                                      "AutoFill"
+                                  ],
+                      "PluginBadge":  "插件/脚本 · mazeFX · AutoFill v1.1.5",
+                      "Category":  "专精插件 / 生长",
+                      "Summary":  "双层水波电路迷宫生长（mazeFX + AutoFill 突破 5 点）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "07:12",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  51,
+                      "Title":  "AE 文字歌词动效变形（AE Lyric Morph Motion）",
+                      "FileNameNoExt":  "AE-文字歌词动效变形",
+                      "Slug":  "ae-lyric-morph-motion",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-lyric-morph-motion/AE-文字歌词动效变形.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "TextExploder",
+                                      "Super Morphings"
+                                  ],
+                      "PluginBadge":  "脚本 · TextExploder · Super Morphings 1.0.2",
+                      "Category":  "脚本动效 / 文字",
+                      "Summary":  "歌词文字拆分变形与拖尾连线（含原生替代）",
+                      "SourceUrl":  "https://space.bilibili.com/360442264",
+                      "BvId":  "",
+                      "Duration":  "04:16",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  52,
+                      "Title":  "AE 卡通燃烧转场（扩张圆 + 错帧白环 + 跳动火星火圈）",
+                      "FileNameNoExt":  "AE-卡通燃烧转场",
+                      "Slug":  "ae-cartoon-fire-transition",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-cartoon-fire-transition/AE-卡通燃烧转场.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "核心原生 · Deep Glow (可选)",
+                      "Category":  "核心原生 / 转场",
+                      "Summary":  "圆形毛边缩放 + 反向 Alpha 错帧火圈燃烧转场",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1rzUyzNEZV/",
+                      "BvId":  "BV1rzUyzNEZV",
+                      "Duration":  "02:33",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  53,
+                      "Title":  "AE 风格化 3D 文字碰撞效果（Physic3D 动力学 + 批量赋色 + 油画卡通风格化）",
+                      "FileNameNoExt":  "AE-风格化 3D 文字碰撞效果",
+                      "Slug":  "ae-stylized-text-collision",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-stylized-text-collision/AE-风格化 3D 文字碰撞效果.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Physic3D",
+                                      "Video Gogh"
+                                  ],
+                      "PluginBadge":  "扩展/插件 · Physic3D (AE 2026.3+) · Video Gogh",
+                      "Category":  "物理扩展 / 3D",
+                      "Summary":  "文字拆字母 3D 刚体碰撞掉落与油画风格化",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1uJUkzgE6y/",
+                      "BvId":  "BV1uJUkzgE6y",
+                      "Duration":  "06:36",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  54,
+                      "Title":  "AE 制作卡通绳索文字（PhysicDesk 2D 物理悬挂）",
+                      "FileNameNoExt":  "AE-制作卡通绳索文字",
+                      "Slug":  "ae-cartoon-rope-text",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-cartoon-rope-text/AE-制作卡通绳索文字.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "PhysicDesk"
+                                  ],
+                      "PluginBadge":  "扩展 · PhysicDesk v2.4.440",
+                      "Category":  "物理扩展 / 文字",
+                      "Summary":  "弹性绳索悬挂卡通文字坠落摆动",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1z7UrzQEh7/",
+                      "BvId":  "BV1z7UrzQEh7",
+                      "Duration":  "03:22",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  55,
+                      "Title":  "AE 音游金属方块起伏（Element 3D 阵列网格 + 位置噪波涟漪）",
+                      "FileNameNoExt":  "AE-音游金属方块起伏",
+                      "Slug":  "ae-rhythm-cube-wave",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-rhythm-cube-wave/AE-音游金属方块起伏.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "音游风 3D 铬金属方块阵列噪波起伏",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1YzUozXEpP/",
+                      "BvId":  "BV1YzUozXEpP",
+                      "Duration":  "02:54",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  56,
+                      "Title":  "AE Candy 风卡通白边魔方动画（E3D 双盒白边壳 + 单层导出拆 3 组旋转）",
+                      "FileNameNoExt":  "AE-Candy 风卡通白边魔方动画",
+                      "Slug":  "ae-candy-rubik-anim",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-candy-rubik-anim/AE-Candy 风卡通白边魔方动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "Candy 风白边镂空 3×1×3 魔方拼图动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1ebUrz5Ett/",
+                      "BvId":  "BV1ebUrz5Ett",
+                      "Duration":  "03:39",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  57,
+                      "Title":  "AE 真 3D 盘绕文字流动（Stardust 路径变形双环丝带）",
+                      "FileNameNoExt":  "AE-真 3D 盘绕文字流动",
+                      "Slug":  "ae-coiled-text-flow",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-coiled-text-flow/AE-真 3D 盘绕文字流动.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Superluminal Stardust",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "灯光路径变形 3D 双面交错盘绕文字丝带",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1saUYzgEMY/",
+                      "BvId":  "BV1saUYzgEMY",
+                      "Duration":  "06:01",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  58,
+                      "Title":  "AE 9块9创意转场（折纸鸽子 3D 折叠飞走）",
+                      "FileNameNoExt":  "AE-9块9创意转场",
+                      "Slug":  "ae-creative-transition-99",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-creative-transition-99/AE-9块9创意转场.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Transformer"
+                                  ],
+                      "PluginBadge":  "扩展 · Transformer CEP",
+                      "Category":  "CEP 扩展 / 转场",
+                      "Summary":  "折纸鸽子 3D 翻转创意转场（Extended 预设）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1mmmUzHEkZ/",
+                      "BvId":  "BV1mmmUzHEkZ",
+                      "Duration":  "01:44",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  59,
+                      "Title":  "AE 制作卡通玻璃破碎（Element 3D 双群组径向爆裂）",
+                      "FileNameNoExt":  "AE-制作卡通玻璃破碎",
+                      "Slug":  "ae-cartoon-glass-shatter",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-cartoon-glass-shatter/AE-制作卡通玻璃破碎.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Motion Design",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "径向紫粉折射卡通玻璃碎片炸开",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1DRCXztEDG/",
+                      "BvId":  "BV1DRCXztEDG",
+                      "Duration":  "02:54",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  60,
+                      "Title":  "AE 制作卡通水面花瓣（Element 3D + 焦散涟漪折射）",
+                      "FileNameNoExt":  "AE-制作卡通水面花瓣",
+                      "Slug":  "ae-cartoon-water-petals",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-cartoon-water-petals/AE-制作卡通水面花瓣.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件+原生 · Element 3D + AE 焦散",
+                      "Category":  "3D混合 / 原生焦散",
+                      "Summary":  "卡通水面 3D 花瓣倒影与原生焦散涟漪",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1UNC2zqE6E/",
+                      "BvId":  "BV1UNC2zqE6E",
+                      "Duration":  "06:02",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  61,
+                      "Title":  "AE 卡通玻璃星空钟摆球（Element 3D 牛顿摆）",
+                      "FileNameNoExt":  "AE-卡通玻璃星空钟摆球",
+                      "Slug":  "ae-cartoon-pendulum-balls",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-cartoon-pendulum-balls/AE-卡通玻璃星空钟摆球.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "四色星空玻璃牛顿摆球单摆循环动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1NRC2zNEph/",
+                      "BvId":  "BV1NRC2zNEph",
+                      "Duration":  "10:34",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  62,
+                      "Title":  "AE 制作卡通字母掉落（PhysicDesk 2D 物理问号雨与碰撞堆叠）",
+                      "FileNameNoExt":  "AE-制作卡通字母掉落",
+                      "Slug":  "ae-cartoon-letter-drop",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-cartoon-letter-drop/AE-制作卡通字母掉落.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "PhysicDesk"
+                                  ],
+                      "PluginBadge":  "扩展 · PhysicDesk v2.4.440",
+                      "Category":  "物理扩展 / 文字",
+                      "Summary":  "卡通问号字母线发射物理掉落堆积",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1KSCWzuERc/",
+                      "BvId":  "BV1KSCWzuERc",
+                      "Duration":  "03:10",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  63,
+                      "Title":  "AE 创意文字动画（「累」字拧发条生长弯曲 + 物理坍塌）",
+                      "FileNameNoExt":  "AE-创意文字动画",
+                      "Slug":  "ae-creative-text-anim",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-creative-text-anim/AE-创意文字动画.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Newton 4"
+                                  ],
+                      "PluginBadge":  "插件+原生 · Newton 4 + AE 原生",
+                      "Category":  "物理插件 / 文字",
+                      "Summary":  "拆解文字 3D 拧发条 + 逐节生长 + 刚体坍塌",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1U5CEzoEsa/",
+                      "BvId":  "BV1U5CEzoEsa",
+                      "Duration":  "09:32",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  64,
+                      "Title":  "AE 文字卡片翻转与 RGB 描边拖尾动画",
+                      "FileNameNoExt":  "AE-文字卡片翻转与 RGB 描边拖尾动画",
+                      "Slug":  "ae-text-flip-anim",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-text-flip-anim/AE-文字卡片翻转与 RGB 描边拖尾动画.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生 (Card Wipe)",
+                      "Category":  "纯原生 / 文字",
+                      "Summary":  "原生卡片擦除双面翻转文字与 RGB 错帧描边",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV13bC7zbEV9/",
+                      "BvId":  "BV13bC7zbEV9",
+                      "Duration":  "06:55",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  65,
+                      "Title":  "AE 制作卡通 3D 流动胶卷效果",
+                      "FileNameNoExt":  "AE-制作卡通 3D 流动胶卷效果",
+                      "Slug":  "ae-cartoon-film-strip",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-cartoon-film-strip/AE-制作卡通 3D 流动胶卷效果.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "BAO Boa"
+                                  ],
+                      "PluginBadge":  "插件 · BAO Boa",
+                      "Category":  "专精插件 / 路径",
+                      "Summary":  "3D 扭转彩斑卡通胶卷流动与硬边白投影",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1roCYzsEi5/",
+                      "BvId":  "BV1roCYzsEi5",
+                      "Duration":  "05:39",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  66,
+                      "Title":  "AE 电波扩散特效（无线电波 + 水平折痕 + Alpha 渐变层次）",
+                      "FileNameNoExt":  "AE-电波扩散特效",
+                      "Slug":  "ae-radio-wave-expand",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-radio-wave-expand/AE-电波扩散特效.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "核心原生 · Deep Glow (可选)",
+                      "Category":  "核心原生 / 风格化",
+                      "Summary":  "无线电波扩散 + 色光渐变与亮度遮罩双层环",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV15DCFznErd/",
+                      "BvId":  "BV15DCFznErd",
+                      "Duration":  "04:58",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  67,
+                      "Title":  "AE 水彩墨条流动（油画风粒子拖尾生长）",
+                      "FileNameNoExt":  "AE-水彩墨条流动",
+                      "Slug":  "ae-watercolor-ink-flow",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-watercolor-ink-flow/AE-水彩墨条流动.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "水彩墨条多系统父子拖尾与时间取样染色",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1qekkzMEgG/",
+                      "BvId":  "BV1qekkzMEgG",
+                      "Duration":  "06:19",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  68,
+                      "Title":  "AE 方块图像转场（Grid + Auto-trace + Element 3D 阵列穿梭）",
+                      "FileNameNoExt":  "AE-方块图像转场",
+                      "Slug":  "ae-block-image-transition",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-block-image-transition/AE-方块图像转场.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "网格自动追踪切片 Z 轴 8 层方块穿梭转场",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1g71vzmEoG/",
+                      "BvId":  "BV1g71vzmEoG",
+                      "Duration":  "03:53",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  69,
+                      "Title":  "AE 制作卡通风车转动（Element 3D 弯曲阵列 + Trapcode Particular 飘叶）",
+                      "FileNameNoExt":  "AE-制作卡通风车转动",
+                      "Slug":  "ae-cartoon-windmill-spin",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-cartoon-windmill-spin/AE-制作卡通风车转动.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Particular",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "弯曲四叶卡通风车阵列与风吹叶片粒子",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1x71QzQE7b/",
+                      "BvId":  "BV1x71QzQE7b",
+                      "Duration":  "06:55",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  70,
+                      "Title":  "AE 卡通星星转场（Particular 双星精灵 + 渐变上色 + 手绘白描边）",
+                      "FileNameNoExt":  "AE-卡通星星转场",
+                      "Slug":  "ae-cartoon-star-transition",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-cartoon-star-transition/AE-卡通星星转场.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular + AE 原生",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "卡通四芒星精灵渐变上色与白描边转场",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1Voy6zaEwg/",
+                      "BvId":  "BV1Voy6zaEwg",
+                      "Duration":  "04:15",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  71,
+                      "Title":  "AE 制作流动水彩线条背景",
+                      "FileNameNoExt":  "AE-制作流动水彩线条背景",
+                      "Slug":  "ae-watercolor-line-bg",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-watercolor-line-bg/AE-制作流动水彩线条背景.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生",
+                      "Category":  "纯原生 / 背景",
+                      "Summary":  "7 步纯原生分形拉丝水彩流动条纹背景",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV18GyozqEAs/",
+                      "BvId":  "BV18GyozqEAs",
+                      "Duration":  "03:35",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  72,
+                      "Title":  "AE 制作魔法卡牌",
+                      "FileNameNoExt":  "AE-制作魔法卡牌",
+                      "Slug":  "ae-magic-card-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-magic-card-effect/AE-制作魔法卡牌.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode 3D Stroke",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · E3D · Trapcode 3D Stroke",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "3D 翻转魔法卡牌与环形流光描边",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1DnStzKEGn/",
+                      "BvId":  "BV1DnStzKEGn",
+                      "Duration":  "14:22",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  73,
+                      "Title":  "AE 制作武器粒子流光",
+                      "FileNameNoExt":  "AE-制作武器粒子流光",
+                      "Slug":  "ae-weapon-particle-glow",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-weapon-particle-glow/AE-制作武器粒子流光.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "武器轮廓粒子流光与拖尾辉光",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1aXUQzBE7U/",
+                      "BvId":  "BV1aXUQzBE7U",
+                      "Duration":  "09:37",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  74,
+                      "Title":  "AE 制作粒子驱动音频（Form 多路响应与多层错位波浪）",
+                      "FileNameNoExt":  "AE-制作粒子驱动音频",
+                      "Slug":  "ae-particle-driven-audio",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-particle-driven-audio/AE-制作粒子驱动音频.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form",
+                                      "Trapcode Sound Keys"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Form · Sound Keys (可选)",
+                      "Category":  "粒子 / Form",
+                      "Summary":  "音频振幅驱动 3D 粒子阵列波形",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1VhUXzkEjV/",
+                      "BvId":  "BV1VhUXzkEjV",
+                      "Duration":  "10:33",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  75,
+                      "Title":  "AE 制作炫酷掌中城市特效",
+                      "FileNameNoExt":  "AE-制作炫酷掌中城市特效",
+                      "Slug":  "ae-palm-city-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-palm-city-effect/AE-制作炫酷掌中城市特效.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D v2",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "掌中悬浮 3D 微缩城市立体合成",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1sCUDzdE74/",
+                      "BvId":  "BV1sCUDzdE74",
+                      "Duration":  "10:31",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  76,
+                      "Title":  "AE 制作图书打开效果（Book Open Effect）",
+                      "FileNameNoExt":  "AE-制作图书打开效果",
+                      "Slug":  "ae-book-open-effect",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-book-open-effect/AE-制作图书打开效果.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生（零第三方插件）",
+                      "Category":  "纯原生 / 3D合成",
+                      "Summary":  "纯原生 3D 图层翻转打开图书动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1fQUUzrEpN/",
+                      "BvId":  "BV1fQUUzrEpN",
+                      "Duration":  "14:08",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  77,
+                      "Title":  "AE 制作桌面圣诞树汇聚",
+                      "FileNameNoExt":  "AE-制作桌面圣诞树汇聚",
+                      "Slug":  "ae-desk-xmas-tree-converge",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-desk-xmas-tree-converge/AE-制作桌面圣诞树汇聚.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Form",
+                                      "Trapcode Starglow",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · E3D (2.2.3) · Form · Starglow",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "桌面圣诞树星光粒子汇聚成树",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV15PU6zkELE/",
+                      "BvId":  "BV15PU6zkELE",
+                      "Duration":  "08:24",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  78,
+                      "Title":  "AE 制作音游方块螺旋空间",
+                      "FileNameNoExt":  "AE-制作音游方块螺旋空间",
+                      "Slug":  "ae-rhythm-cube-spiral",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-rhythm-cube-spiral/AE-制作音游方块螺旋空间.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "音游风 3D 方块螺旋空间推进阵列",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV16QSFz3EM2/",
+                      "BvId":  "BV16QSFz3EM2",
+                      "Duration":  "06:01",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  79,
+                      "Title":  "AE 制作 MC 冰屋生长方块动画",
+                      "FileNameNoExt":  "AE-制作 MC 冰屋生长方块动画",
+                      "Slug":  "ae-mc-igloo-growth",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-mc-igloo-growth/AE-制作 MC 冰屋生长方块动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "MC 冰屋像素方块逐层生长动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1KfSczxEyk/",
+                      "BvId":  "BV1KfSczxEyk",
+                      "Duration":  "04:50",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  80,
+                      "Title":  "AE 制作桌面电脑透视效果",
+                      "FileNameNoExt":  "AE-制作桌面电脑透视效果",
+                      "Slug":  "ae-desktop-pc-perspective",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-desktop-pc-perspective/AE-制作桌面电脑透视效果.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "桌面电脑屏幕 3D 空间透视穿出",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1wNSFzCEgb/",
+                      "BvId":  "BV1wNSFzCEgb",
+                      "Duration":  "05:47",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  81,
+                      "Title":  "AE 炸金硬币掉落特效（Gold Burst Effect）",
+                      "FileNameNoExt":  "AE-炸金硬币掉落特效",
+                      "Slug":  "ae-gold-burst-effect",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-gold-burst-effect/AE-炸金硬币掉落特效.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Physic3D",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件+扩展 · E3D (2.2.3) · Physic3D",
+                      "Category":  "3D / 物理混合",
+                      "Summary":  "金币/金属方块爆裂飞散（E3D + 物理）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1R7UxziEvh/",
+                      "BvId":  "BV1R7UxziEvh",
+                      "Duration":  "09:53",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  82,
+                      "Title":  "AE 制作铠甲组合动画（实拍环绕 + Element 3D OBJ 序列穿插）",
+                      "FileNameNoExt":  "AE-制作铠甲组合动画",
+                      "Slug":  "ae-armor-assemble-anim",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-armor-assemble-anim/AE-制作铠甲组合动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "分件铠甲 3D 空间飞入组合动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1bTUszsE8g/",
+                      "BvId":  "BV1bTUszsE8g",
+                      "Duration":  "06:31",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  83,
+                      "Title":  "AE 制作方舟液体环绕特效",
+                      "FileNameNoExt":  "AE-制作方舟液体环绕特效",
+                      "Slug":  "ae-liquid-orbit-effect",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-liquid-orbit-effect/AE-制作方舟液体环绕特效.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "RealFlow"
+                                  ],
+                      "PluginBadge":  "插件 · RealFlow · Element 3D",
+                      "Category":  "流体 / RealFlow+E3D",
+                      "Summary":  "《明日方舟》风液体环绕流体模拟",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1SJUHzUE6i/",
+                      "BvId":  "BV1SJUHzUE6i",
+                      "Duration":  "04:51",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  84,
+                      "Title":  "AE 制作 MC 城堡生长动画",
+                      "FileNameNoExt":  "AE-制作 MC 城堡生长动画",
+                      "Slug":  "ae-mc-castle-growth",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-mc-castle-growth/AE-制作 MC 城堡生长动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "MC 城堡大型方块结构生长动画",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1oPUHzfE2e/",
+                      "BvId":  "BV1oPUHzfE2e",
+                      "Duration":  "03:15",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  85,
+                      "Title":  "AE 制作方舟 P3 教室场景与花瓣飘落",
+                      "FileNameNoExt":  "AE-制作方舟 P3 教室场景与花瓣飘落",
+                      "Slug":  "ae-ark-p3-classroom",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-ark-p3-classroom/AE-制作方舟 P3 教室场景与花瓣飘落.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Deep Glow",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · E3D · Deep Glow 2 · Particular",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "《明日方舟》P3 风格化 3D 教室氛围",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1tKUpz7EKM/",
+                      "BvId":  "BV1tKUpz7EKM",
+                      "Duration":  "07:17",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  86,
+                      "Title":  "AE 绚丽圣诞树粒子",
+                      "FileNameNoExt":  "AE-绚丽圣诞树粒子",
+                      "Slug":  "ae-glowing-xmas-tree-particles",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-glowing-xmas-tree-particles/AE-绚丽圣诞树粒子.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Optical Flares"
+                                  ],
+                      "PluginBadge":  "插件 · Particular · Optical Flares",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "绚丽发光圣诞树螺旋粒子与光学耀斑",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV17fUjzmEuG/",
+                      "BvId":  "BV17fUjzmEuG",
+                      "Duration":  "08:56",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  87,
+                      "Title":  "AE 制作胶卷环绕（Film Strip Orbit）",
+                      "FileNameNoExt":  "AE-制作胶卷环绕",
+                      "Slug":  "ae-film-strip-orbit",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-film-strip-orbit/AE-制作胶卷环绕.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生",
+                      "Category":  "纯原生 / 3D合成",
+                      "Summary":  "纯原生 3D 胶卷圆环环绕旋转展示",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1JeU7z9Efz/",
+                      "BvId":  "BV1JeU7z9Efz",
+                      "Duration":  "02:47",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  88,
+                      "Title":  "AE 粒子圣诞树制作（发光螺旋粒子与星光氛围）",
+                      "FileNameNoExt":  "AE-粒子圣诞树制作",
+                      "Slug":  "ae-particle-xmas-tree",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-particle-xmas-tree/AE-粒子圣诞树制作.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "3D 螺旋路径发射粒子圣诞树",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1HsUizkEu7/",
+                      "BvId":  "BV1HsUizkEu7",
+                      "Duration":  "08:54",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  89,
+                      "Title":  "AE 制作酒鬼女神倒酒效果",
+                      "FileNameNoExt":  "AE-制作酒鬼女神倒酒效果",
+                      "Slug":  "ae-wine-pour-effect",
+                      "RelPath":  "01-AE特效案例库/01-纯AE原生/ae-wine-pour-effect/AE-制作酒鬼女神倒酒效果.md",
+                      "Pipeline":  "01-纯AE原生",
+                      "PluginRequired":  false,
+                      "Plugins":  [
+                                      "AE原生"
+                                  ],
+                      "PluginBadge":  "原生 · AE 原生（零第三方插件）",
+                      "Category":  "纯原生 / 风格化",
+                      "Summary":  "风格化《酒鬼女神》倒酒液体动效",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1iKmfzFEhf/",
+                      "BvId":  "BV1iKmfzFEhf",
+                      "Duration":  "03:20",
+                      "ImagesCount":  6,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  90,
+                      "Title":  "镜头运动中铠甲合成（AE + Element 3D）",
+                      "FileNameNoExt":  "AE-镜头运动中铠甲合成",
+                      "Slug":  "ae-tracked-armor-comp",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-tracked-armor-comp/AE-镜头运动中铠甲合成.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / 追踪合成",
+                      "Summary":  "镜头运动跟踪中的 3D 铠甲实景合成",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1rXmdzcEzS/",
+                      "BvId":  "BV1rXmdzcEzS",
+                      "Duration":  "06:17",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  91,
+                      "Title":  "AE 制作酒鬼女神酒杯洒水（RealFlow 10 + Element 3D）",
+                      "FileNameNoExt":  "AE-制作酒鬼女神酒杯洒水",
+                      "Slug":  "ae-wine-glass-splash",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-wine-glass-splash/AE-制作酒鬼女神酒杯洒水.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "RealFlow"
+                                  ],
+                      "PluginBadge":  "插件 · RealFlow 10 · Element 3D",
+                      "Category":  "流体 / RealFlow+E3D",
+                      "Summary":  "酒杯液体倾泻洒水流体与玻璃材质",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1qom9zSECu/",
+                      "BvId":  "BV1qom9zSECu",
+                      "Duration":  "05:46",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  92,
+                      "Title":  "魔法少女灵魂宝石 3D 渲染与辉光",
+                      "FileNameNoExt":  "AE-魔法少女灵魂宝石 3D 渲染与辉光",
+                      "Slug":  "ae-soul-gem-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-soul-gem-effect/AE-魔法少女灵魂宝石 3D 渲染与辉光.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Deep Glow",
+                                      "Pro Shaders 2"
+                                  ],
+                      "PluginBadge":  "插件 · E3D · Pro Shaders 2 · Deep Glow 2",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "魔法少女多面体灵魂宝石折射发光",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV17vmRz9Edb/",
+                      "BvId":  "BV17vmRz9Edb",
+                      "Duration":  "04:18",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  93,
+                      "Title":  "AE 制作乒乓球火焰光晕与粒子拖尾特效",
+                      "FileNameNoExt":  "AE-制作乒乓球火焰光晕与粒子拖尾特效",
+                      "Slug":  "ae-pingpong-effect",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-pingpong-effect/AE-制作乒乓球火焰光晕与粒子拖尾特效.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular",
+                                      "Optical Flares"
+                                  ],
+                      "PluginBadge":  "插件 · Optical Flares · Particular",
+                      "Category":  "粒子 / 光学耀斑",
+                      "Summary":  "乒乓球高速拖尾光斑与击球迸发粒子",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1HvmmzrE9g/",
+                      "BvId":  "BV1HvmmzrE9g",
+                      "Duration":  "02:17",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  94,
+                      "Title":  "AE 螺旋水流环绕效果（RealFlow 10 + Element 3D）",
+                      "FileNameNoExt":  "AE-螺旋水流环绕效果",
+                      "Slug":  "ae-spiral-water-flow",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-spiral-water-flow/AE-螺旋水流环绕效果.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "RealFlow",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · RealFlow 10 · E3D (2.2.3)",
+                      "Category":  "流体 / RealFlow+E3D",
+                      "Summary":  "螺旋上升水流模拟与 E3D 折射渲染",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1zEm2zYEg4/",
+                      "BvId":  "BV1zEm2zYEg4",
+                      "Duration":  "04:02",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  95,
+                      "Title":  "AE 制作王者荣耀阶梯生长动画",
+                      "FileNameNoExt":  "AE-制作王者荣耀阶梯生长动画",
+                      "Slug":  "ae-staircase-growth-anim",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-staircase-growth-anim/AE-制作王者荣耀阶梯生长动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《王者荣耀》风 3D 阶梯逐级生长",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1JYUKzREH3/",
+                      "BvId":  "BV1JYUKzREH3",
+                      "Duration":  "07:16",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  96,
+                      "Title":  "AE 制作飞舞的门票动画",
+                      "FileNameNoExt":  "AE-制作飞舞的门票动画",
+                      "Slug":  "ae-flying-tickets-anim",
+                      "RelPath":  "01-AE特效案例库/03-Trapcode粒子与3D/ae-flying-tickets-anim/AE-制作飞舞的门票动画.md",
+                      "Pipeline":  "03-Trapcode粒子与3D",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Trapcode Particular",
+                      "Category":  "粒子 / Particular",
+                      "Summary":  "3D 空间飞舞旋转门票精灵粒子群",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1mZUKzqEHg/",
+                      "BvId":  "BV1mZUKzqEHg",
+                      "Duration":  "05:43",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  97,
+                      "Title":  "AE 制作崩坏炫彩心脏",
+                      "FileNameNoExt":  "AE-制作崩坏炫彩心脏",
+                      "Slug":  "ae-chromatic-heart-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-chromatic-heart-effect/AE-制作崩坏炫彩心脏.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · E3D (2.2.3) · Holographic Foil",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《崩坏》风全息炫彩箔材质 3D 心脏",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1YXCRzqEzK/",
+                      "BvId":  "BV1YXCRzqEzK",
+                      "Duration":  "05:57",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  98,
+                      "Title":  "AE 制作崩坏时间隧道（Element 3D 空间阵列法）",
+                      "FileNameNoExt":  "AE-制作崩坏时间隧道",
+                      "Slug":  "ae-time-tunnel-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-time-tunnel-effect/AE-制作崩坏时间隧道.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《崩坏》风 3D 几何时间隧道穿梭",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1yHCDzGECY/",
+                      "BvId":  "BV1yHCDzGECY",
+                      "Duration":  "06:37",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  99,
+                      "Title":  "AE 制作崩坏水晶苹果",
+                      "FileNameNoExt":  "AE-制作崩坏水晶苹果",
+                      "Slug":  "ae-crystal-apple-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-crystal-apple-effect/AE-制作崩坏水晶苹果.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《崩坏》风透明折射水晶苹果质感",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV17ECQzPEsx/",
+                      "BvId":  "BV17ECQzPEsx",
+                      "Duration":  "06:40",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  100,
+                      "Title":  "AE MC 风格三维破碎效果（Minecraft Block Shatter）",
+                      "FileNameNoExt":  "AE-MC 风格三维破碎效果",
+                      "Slug":  "ae-mc-shatter-effect",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-mc-shatter-effect/AE-MC 风格三维破碎效果.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Physic3D"
+                                  ],
+                      "PluginBadge":  "扩展 · Physic3D",
+                      "Category":  "物理扩展 / 3D",
+                      "Summary":  "MC 像素方块 3D 刚体破碎坍塌",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1JsC2zRETx/",
+                      "BvId":  "BV1JsC2zRETx",
+                      "Duration":  "06:19",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  101,
+                      "Title":  "崩坏罗盘水下气泡效果",
+                      "FileNameNoExt":  "AE-崩坏罗盘水下气泡效果",
+                      "Slug":  "ae-compass-underwater-bubbles",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-compass-underwater-bubbles/AE-崩坏罗盘水下气泡效果.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Trapcode Particular"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Particular",
+                      "Category":  "3D混合 / E3D+粒子",
+                      "Summary":  "《崩坏》风 3D 罗盘与水下上升气泡",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1icyPzPEXy/",
+                      "BvId":  "BV1icyPzPEXy",
+                      "Duration":  "07:30",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  102,
+                      "Title":  "AE 制作崩坏悬挂胶片效果",
+                      "FileNameNoExt":  "AE-制作崩坏悬挂胶片效果",
+                      "Slug":  "ae-hanging-film-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-hanging-film-effect/AE-制作崩坏悬挂胶片效果.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《崩坏》风 3D 悬挂飘动胶片阵列",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1KByczGEEA/",
+                      "BvId":  "BV1KByczGEEA",
+                      "Duration":  "08:52",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  103,
+                      "Title":  "AE 制作崩坏底片运动（Film Negative Motion）",
+                      "FileNameNoExt":  "AE-制作崩坏底片运动",
+                      "Slug":  "ae-film-negative-motion",
+                      "RelPath":  "01-AE特效案例库/04-Stardust节点粒子/ae-film-negative-motion/AE-制作崩坏底片运动.md",
+                      "Pipeline":  "04-Stardust节点粒子",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Superluminal Stardust"
+                                  ],
+                      "PluginBadge":  "插件 · Superluminal Stardust",
+                      "Category":  "节点粒子 / Stardust",
+                      "Summary":  "《崩坏》风 Stardust 底片空间运动",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1ZRycz8Exh/",
+                      "BvId":  "BV1ZRycz8Exh",
+                      "Duration":  "09:15",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  104,
+                      "Title":  "AE 一键胶卷空间制作",
+                      "FileNameNoExt":  "AE-一键胶卷空间制作",
+                      "Slug":  "ae-oneclick-film-space",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-oneclick-film-space/AE-一键胶卷空间制作.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "一键生成 3D 胶卷空间环绕展示",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1zbCxzhEjD/",
+                      "BvId":  "BV1zbCxzhEjD",
+                      "Duration":  "06:26",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  105,
+                      "Title":  "流浪地球3 翻转动画 3.0（AE 双面分块自定义翻转）",
+                      "FileNameNoExt":  "AE-流浪地球3 翻转动画 3.0",
+                      "Slug":  "ae-flip-title-v3",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-flip-title-v3/AE-流浪地球3 翻转动画 3.0.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Cut By Mask"
+                                  ],
+                      "PluginBadge":  "扩展 · Cut By Mask",
+                      "Category":  "CEP 扩展 / 文字",
+                      "Summary":  "《流浪地球3》风遮罩翻转标题 3.0",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1PcC4zzEwF/",
+                      "BvId":  "BV1PcC4zzEwF",
+                      "Duration":  "04:03",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  106,
+                      "Title":  "AE 火影变脸特效（Element 3D 双群组翻页剥离）",
+                      "FileNameNoExt":  "AE-火影变脸特效",
+                      "Slug":  "ae-face-morph-effect",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-face-morph-effect/AE-火影变脸特效.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《火影》风 3D 几何面具翻转切换变脸",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1A1C7zmEgg/",
+                      "BvId":  "BV1A1C7zmEgg",
+                      "Duration":  "05:21",
+                      "ImagesCount":  8,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  107,
+                      "Title":  "酒鬼女神 OP 风格化杯子（Element 3D + CC Threshold RGB）",
+                      "FileNameNoExt":  "AE-酒鬼女神 OP 风格化杯子",
+                      "Slug":  "ae-stylized-cup-op",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-stylized-cup-op/AE-酒鬼女神 OP 风格化杯子.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D (2.2.3)",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "《酒鬼女神》OP 风格化 3D 杯子动效",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1eZCizHEW1/",
+                      "BvId":  "BV1eZCizHEW1",
+                      "Duration":  "04:50",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  108,
+                      "Title":  "酒鬼女神OP 双面硬币掉落与刚体堆砌",
+                      "FileNameNoExt":  "AE-酒鬼女神OP 双面硬币掉落与刚体堆砌",
+                      "Slug":  "ae-coin-drop-op",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-coin-drop-op/AE-酒鬼女神OP 双面硬币掉落与刚体堆砌.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Physic3D"
+                                  ],
+                      "PluginBadge":  "扩展 · Physic3D",
+                      "Category":  "物理扩展 / 3D",
+                      "Summary":  "《酒鬼女神》OP 硬币 3D 物理掉落堆积",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1PeCezcEdD/",
+                      "BvId":  "BV1PeCezcEdD",
+                      "Duration":  "10:35",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  109,
+                      "Title":  "AE 制作地面幻术螺旋",
+                      "FileNameNoExt":  "AE-制作地面幻术螺旋",
+                      "Slug":  "ae-ground-illusion-spiral",
+                      "RelPath":  "01-AE特效案例库/05-物理流体与专精扩展/ae-ground-illusion-spiral/AE-制作地面幻术螺旋.md",
+                      "Pipeline":  "05-物理流体与专精扩展",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "BR Projection",
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · BR Projection 1.01 · E3D (2.2.2)",
+                      "Category":  "专精插件 / 投影",
+                      "Summary":  "地面错觉螺旋透视投射（BR Projection）",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1vuCFzEEn5/",
+                      "BvId":  "BV1vuCFzEEn5",
+                      "Duration":  "03:56",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  110,
+                      "Title":  "AE 制作地面生长动画",
+                      "FileNameNoExt":  "AE-制作地面生长动画",
+                      "Slug":  "ae-ground-growth-anim",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-ground-growth-anim/AE-制作地面生长动画.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D",
+                                      "Deep Glow"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D · Deep Glow 2",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "3D 地面几何结构生长与辉光氛围",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV1FHCczFEuS/",
+                      "BvId":  "BV1FHCczFEuS",
+                      "Duration":  "04:56",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  },
+                  {
+                      "Num":  111,
+                      "Title":  "AE 制作 3D 剑阵环绕（Magic Sword Circle）",
+                      "FileNameNoExt":  "AE-制作 3D 剑阵环绕",
+                      "Slug":  "ae-magic-sword-circle",
+                      "RelPath":  "01-AE特效案例库/02-Element3D与混合/ae-magic-sword-circle/AE-制作 3D 剑阵环绕.md",
+                      "Pipeline":  "02-Element3D与混合",
+                      "PluginRequired":  true,
+                      "Plugins":  [
+                                      "Element 3D"
+                                  ],
+                      "PluginBadge":  "插件 · Element 3D v2.2+",
+                      "Category":  "3D / Element 3D",
+                      "Summary":  "3D 飞剑阵列环绕旋转剑阵特效",
+                      "SourceUrl":  "https://www.bilibili.com/video/BV12mkSz6Eky/",
+                      "BvId":  "BV12mkSz6Eky",
+                      "Duration":  "04:35",
+                      "ImagesCount":  7,
+                      "HasParamSheet":  false
+                  }
+              ]
+}
